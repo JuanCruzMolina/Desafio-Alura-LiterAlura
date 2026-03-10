@@ -1,10 +1,8 @@
-# LiterAlura 📚✨
+# LiterAlura!
 
 LiterAlura es una aplicación de consola para consultar y gestionar libros de dominio público en varios idiomas. Desarrollada en Java con Spring Boot y PostgreSQL, se conecta a la API de [Gutendex](https://gutendex.com/) para obtener información sobre libros del Proyecto Gutenberg y almacenarla localmente.
 
-Este proyecto forma parte del **Challenge One** del programa Alura ONE (Oracle Next Education).
 
----
 
 ## ✨ Características
 
@@ -14,16 +12,7 @@ Este proyecto forma parte del **Challenge One** del programa Alura ONE (Oracle N
 - **Filtrar autores por año** de nacimiento
 - **Consultar libros por idioma** (inglés y español)
 
----
 
-## 🛠️ Tecnologías utilizadas
-
-![Java](https://img.shields.io/badge/Java-17-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-3.2-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
-
----
 
 ## 📋 Requisitos previos
 
@@ -52,15 +41,6 @@ Antes de ejecutar la aplicación, debes crear la base de datos manualmente. Opci
 - Nombre: `literatura`
 - Guardar
 
-**Con SQL Shell (psql):**
-```sql
-CREATE DATABASE literatura;
-```
-
-**Desde la línea de comandos** (ajusta la ruta según tu instalación):
-```bash
-"C:\Program Files\PostgreSQL\16\bin\psql.exe" -U postgres -c "CREATE DATABASE literatura;"
-```
 
 ### 3. Configurar `application.properties`
 
@@ -74,24 +54,7 @@ spring.datasource.password=TU_CONTRASEÑA
 
 Reemplaza `TU_USUARIO` y `TU_CONTRASEÑA` con tus credenciales de PostgreSQL. Por defecto, el usuario suele ser `postgres`.
 
-### 4. Ejecutar la aplicación
 
-**Opción A - Con Maven (línea de comandos):**
-
-```bash
-./mvnw spring-boot:run
-```
-
-En Windows:
-```bash
-mvnw.cmd spring-boot:run
-```
-
-**Opción B - Con IntelliJ IDEA:**
-- Abre el proyecto como proyecto Maven
-- Ejecuta la clase `LiterAluraApplication` (clic derecho → Run)
-
----
 
 ## 📖 Uso
 
@@ -131,10 +94,3 @@ LiterAlura/
 
 Este proyecto es de código abierto y está disponible bajo la licencia MIT.
 
----
-
-## 🙏 Agradecimientos
-
-- [Gutendex API](https://gutendex.com/) - API para libros del Proyecto Gutenberg
-- [Alura ONE](https://www.aluracursos.com/one) - Oracle Next Education
-- Proyecto basado en el repositorio de [IsaacCuautle/LiterAlura](https://github.com/IsaacCuautle/LiterAlura)
